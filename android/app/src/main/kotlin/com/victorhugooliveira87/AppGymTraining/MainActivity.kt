@@ -1,4 +1,4 @@
-package com.victorhugooliveira87.treino_mais
+package com.victorhugooliveira87.AppGymTraining
 
 import io.flutter.embedding.android.FlutterActivity
 
